@@ -1,0 +1,1 @@
+{"required":true,"package":"hooks","compatibilityLevel":"JAVA_21","mixins":["Combat","Hand","Shield","HoldMob","BarrierCollision","HollowWorld","HollowSpace","HollowTicks","FlowLock","FlightSave"],"client":["Input","Scroll","Bar","Sleeve","Gestures","FirstCast","Film","Squash","NoHand","Still","FilmHud","HollowRender","React","Legs"],"injectors":{"defaultRequire":1}}
